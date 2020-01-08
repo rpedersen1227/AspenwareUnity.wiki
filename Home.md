@@ -2,4 +2,4 @@ Welcome to Unity
 
 Here is the description of unity
 
-[Unity Principles](http://www.aspenware.com)
+[Unity Principles](https://github.com/rpedersen1227/AspenwareUnity/wiki/Unity-Principles)
